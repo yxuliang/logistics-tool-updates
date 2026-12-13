@@ -2,11 +2,11 @@
 
 USPS / GOFO / SpeedX 物流标签批处理与表格自动化工具。此仓库仅用于分发软件与更新说明。
 
-## 推荐下载：v2.15.0
+## 推荐下载：v2.15.1
 
-- **[Windows x64 安装版（推荐）](https://github.com/yxuliang/logistics-tool-updates/releases/download/v2.15.0/USPS_GOFO_Label_Tool-2.15.0-Windows-x64-Setup.exe)**
-- [Windows x64 便携版](https://github.com/yxuliang/logistics-tool-updates/releases/download/v2.15.0/USPS_GOFO_Label_Tool-2.15.0-Windows-x64-Portable.zip)
-- [版本说明及文件校验值](https://github.com/yxuliang/logistics-tool-updates/releases/tag/v2.15.0)
+- **[Windows x64 安装版（推荐）](https://github.com/yxuliang/logistics-tool-updates/releases/download/v2.15.1/USPS_GOFO_Label_Tool-2.15.1-Windows-x64-Setup.exe)**
+- [Windows x64 便携版](https://github.com/yxuliang/logistics-tool-updates/releases/download/v2.15.1/USPS_GOFO_Label_Tool-2.15.1-Windows-x64-Portable.zip)
+- [版本说明及文件校验值](https://github.com/yxuliang/logistics-tool-updates/releases/tag/v2.15.1)
 - [全部历史版本](https://github.com/yxuliang/logistics-tool-updates/releases)
 
 支持 Windows 10/11 x64，不需要安装 Python。本次没有 macOS 成品。
@@ -15,13 +15,15 @@ GitHub 自动生成的 Source code 压缩包只有本仓库说明，不是软件
 ## 首次安装与在线升级
 
 1. 下载上方安装版，关闭正在运行的旧版软件后安装，沿用原安装目录。
-2. 之后在软件左下角（旧版右上角）点击“检查软件更新”，按提示下载、校验并确认安装。
+2. 点击左下角“检查软件更新”，再点“检查更新”，按提示下载、校验并确认安装。2.15.0 以前的版本从右上角进入。
 3. 首次检查需确认信任更新渠道；不会后台自动更新或强制安装。
 
 初始版本 **v2.11.1** 保留在历史记录中。它的 GitHub 下载跳转兼容问题已在 **v2.11.2** 修复。
 **2.11.1 及更早版本需要通过本页手动安装最新版本一次，不能依赖旧版的更新入口完成修复。2.11.2 及以上用户可从软件内直接升级。**
 
-2.15.0 将常用工具移到左侧。面单列表支持搜索、只看异常和批量复制报错。SKU 校验支持翻页和查看整张表中的异常。筛选仅影响预览，批处理和导出仍处理全部已导入数据。
+2.15.1 的左侧菜单用不同底色和图标区分工具。点击后在同一窗口右侧切换，返回时保留已选文件和筛选条件。面单的两项高级选项始终可见，默认均不勾选。
+
+历史版本 2.15.0 将常用工具移到左侧。面单列表支持搜索、只看异常和批量复制报错。SKU 校验支持翻页和查看整张表中的异常。筛选仅影响预览，批处理和导出仍处理全部已导入数据。
 
 历史版本 2.14.5 新增「智猴仓-美西4277」，邮编为 91710。普通美西仓邮编更新为 90058，美中仓邮编更新为 60172，适用于仓库邮编回填和智猴发货表。
 
